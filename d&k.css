@@ -1,0 +1,321 @@
+#marque{
+    font-size: 16px;
+    font-weight: bold;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+
+}
+nav{
+    height: 120px;
+    width: 100%;
+    border-bottom: 1px solid rgb(206, 204, 204);
+    display: flex;
+    position: sticky;
+    top:0;
+    background-color: white;
+}
+#logo{
+    height:120PX;
+    width:40%
+}
+#logo > img{
+    margin-left: 120px;
+}
+.search{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    
+}
+.search > input{
+    width:inherit;
+    height: 27.3%;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border: 1px solid black;
+    font-size: 20px;
+    border-left: none;
+    outline: none;
+}
+.search > i {
+    height:29% ;
+    width: 32px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+     border: 1px solid black;
+     border-right: none;
+      border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px; 
+}
+.icons{
+    height: inherit;
+    width: 15%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+    font-size: 25px;
+    margin-right: 150px;
+}
+header{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 20px;   
+}
+.dropdown{
+    display: flex;
+    align-items: center;
+}
+#sale{
+    text-align: center;
+    background-color: rgb(189, 246, 246);
+    margin-top: 10px;
+}
+.banner{
+    margin-top: 5px;
+}
+.bestsellers{
+    width: 100%;
+    height: 120px;
+    margin-top: 30px;
+    flex-direction: column;
+}
+.bestsellers > h1 {
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 36px;
+   
+}
+.buttons{
+   display: flex;
+    align-items: center;
+    justify-content: center;  
+    width: 100%;
+    gap: 30px;
+}
+.buttons > button{
+   height: 50px;
+   width: 120px;
+   border-radius: 5px;
+   border: 1px solid grey;
+   font-size: 20px;
+   font-family: sans-serif;
+   background-color: white;
+}
+.cardsection1{
+    height: 680px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+    
+}
+.card1{
+    height: inherit;
+    width: 300px;
+    border: 1px solid rgb(210, 206, 206);
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px 5px rgb(194, 193, 193);
+}
+.card1 > button{
+    border-radius: 5px;
+    height: 30px;
+    width:120px;
+    border: none;
+    margin-left: 10px;
+    margin-top: 10px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+.card1 > h2{
+    font-family: sans-serif;
+    font-size: 20px;
+    margin-left: 10px;
+}
+.stars{
+    margin-left: 20px;
+    display: flex;
+    
+}
+.grams{
+    width: inherit;
+    height: 50px;
+    margin-top: 15px;
+    margin-left: 16px;
+    gap: 20px;
+   
+}
+.grams > button{
+   width: 80px; 
+   height: 40px;
+   border-radius: 10px;
+   background-color: white;
+   font-size: 18px; 
+}
+#buy1{
+    color: hotpink;
+     background-color: pink;
+     border-radius: 15px;
+     margin-left: 16px;
+     border: none;
+}
+.price{
+    height:120px ;
+    width: inherit;
+}
+.price > h1{
+    font-family: sans-serif;
+    margin-left: 10px;
+    font-size: 25px;
+}
+.price > .cart{
+    width: 90%;
+    height: 60px;
+    background-color: hotpink;
+    color: white;
+    font-size: 20px;
+    border: none;
+    margin-left: 18px;
+    border-radius: 5px;
+}
+.card1 > .allskin{
+    width: 200px;
+}
+#new{
+    font-size: 36px;
+    text-align: center;
+    font-family: sans-serif;
+}
+.cleanbeauty{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 36px;
+    font-family: sans-serif;
+}
+.cleanbeauty1{
+    text-align: center;
+    font-size: 33px;
+    font-family: sans-serif;
+    font-weight: lighter;
+}
+.images{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 140px;
+    margin-top: 40px;
+}
+.border{
+    height: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+.about{
+     text-align: center;
+     font-size: 36px;
+    font-family: sans-serif;
+    
+}
+.banner2{
+    height:300px ;
+    width: 100%;
+    background-color: rgb(243, 194, 211);
+    margin-top: 60px;
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.features{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    justify-content: center;
+}
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: rgb(230, 229, 229);
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 300px;
+}
+.box1,.box2,.box3,.box4{
+    height: 250px;
+    width: 25%;
+
+}
+li,ol{
+    color: rgb(69, 68, 68);
+    list-style: none;
+    font-family: sans-serif;
+    padding-top: 2px;
+    font-size: 24px;
+}
+li:nth-child(1){
+    color: black;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+.box4 > input{
+    height: 44px;
+    width: 250px;
+    margin-top: -180px;
+    border: 2px solid palevioletred;
+    border-radius: 10px;
+    outline: none;
+    font-family: sans-serif;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+.box4 > button{
+    background-color: palevioletred;
+    color: white;
+    width: 100px;
+    height: 44px;
+    border: 1px solid palevioletred;
+    border-radius: 10px;
+    font-family: sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+   
+}
+.box4 > h1{
+    font-family: sans-serif;
+    margin-top: 26px;
+    font-size: 24px;
+}
+.apps{
+    height: 50px;
+    width: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 40px;
+}
